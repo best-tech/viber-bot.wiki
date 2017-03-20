@@ -1,0 +1,1 @@
+Панель управления Новым Магазином: [Viber](http://viber.com/new-shop)
